@@ -1,119 +1,103 @@
-# <h1 align="center">Hi there, I'm <a href="https://github.com/Aocheg">Adanu Oche Gabriel</a> 👋</h1>
+# Hi, I'm Adanu Oche Gabriel 👋
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2E90FA&center=true&vCenter=true&width=650&lines=AI-Native+Full+Stack+Engineer;B.N.Sc.+Graduate+%7C+Registered+Nurse+(RN);Resilient+Mental+Health+Network+(RMHN);Python+%26+Go+(Golang)+Architect;Bridging+Clinical+Science+%26+Intelligent+Software" alt="Typing SVG" />
-  </a>
-</p>
+### Aspiring Full-Stack AI-Native Engineer
+**Python & Go Backend Development | FastAPI | REST APIs**
 
-<p align="center">
-  <a href="mailto:oche8004@gmail.com"><img src="https://img.shields.io/badge/Email-oche8004%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://twitter.com/AdanuOche2"><img src="https://img.shields.io/badge/Twitter%2FX-%40AdanuOche2-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Aocheg"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
+I am a software engineering fellow at Learn2Earn NG, currently focused on backend development with Python and Go while actively expanding my capabilities across frontend development and AI engineering.
+
+I enjoy building practical software solutions, solving problems through code, and exploring how AI can be integrated into applications to address real-world needs.
+
+My background in nursing also gives me a clinical perspective on healthcare workflows, patient safety, and human-centred technology.
 
 ---
 
-### 👨‍💻 About Me
+## 🚀 Featured Projects
 
-> **🎓 Bachelor of Nursing Science (B.N.Sc.)** &nbsp;•&nbsp; **🩺 Registered Nurse (RN)** &nbsp;•&nbsp; **💻 AI-Native Full Stack Engineer**  
-> **🧠 Advocate with Resilient Mental Health Network (RMHN)**  
-> *Bridging clinical science with intelligent, high-performance software engineering to solve high-stakes human and technical challenges.*
+### CareLink
+A Python-based healthcare workflow and clinical continuity platform designed to support hospital workflows, clinical documentation, and patient safety.
 
-I am an **AI-Native Full Stack Engineer**, **Registered Nurse (B.N.Sc., RN)**, and advocate with the **Resilient Mental Health Network (RMHN)** based in Nigeria. I operate at the unique intersection of clinical healthcare practice, mental health advocacy, and modern software engineering.
+**Tech:** Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Docker
 
-My engineering philosophy centers on building robust, scalable architectures—leveraging **Python**, **Go (Golang)**, modern web frameworks, and AI workflows to create systems that deliver measurable real-world impact.
+[View Repository](https://github.com/Aocheg/carelink)
 
-#### 🌟 Core Pillars & Expertise
+### TournamentLab
+A Python application for tournament management, round-robin fixture generation, and league standings.
 
-- 🩺 **Clinical & Technical Synergy:** Leveraging a rigorous clinical foundation (B.N.Sc., RN) to architect empathetic, secure HealthTech systems, clinical decision workflows, and patient data analytics.
-- 🧠 **Mental Health & Social Impact:** Collaborating with the **Resilient Mental Health Network (RMHN)** to drive mental health advocacy, community resilience, and technology-enabled support systems.
-- 🤖 **AI-Native Full Stack Engineering:** Architecting full-stack applications designed from the ground up to integrate AI/LLMs, autonomous agent workflows, and intelligent automation into production systems.
-- ⚙️ **Systems & Backend Craftsmanship:** Writing performant, type-safe, and test-driven backends, APIs, and CLI tools using **Python** and **Go**, prioritizing clean architecture and long-term maintainability.
-- 🎹 **Creative Balance:** Accomplished gospel keyboardist / pianist with a lifelong passion for musical composition and expression.
-- 💬 **Collaborate With Me:** HealthTech innovations, mental health initiatives, AI-driven applications, or backend systems in Python/Go.
-- 📫 **Reach Me Directly:** [oche8004@gmail.com](mailto:oche8004@gmail.com) or on X [@AdanuOche2](https://twitter.com/AdanuOche2).
+**Tech:** Python, JSON, Unit Testing
 
----
+[View Repository](https://github.com/Aocheg/tournament-lab)
 
-### 🛠️ Tech Stack & Skills
+### Go-Reloaded
+A Go-based text processing and parsing utility.
 
-<div align="center">
+**Tech:** Go
 
-#### Core Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,go,js,bash,html,css" alt="Languages" />
-</p>
+[View Repository](https://github.com/Aocheg/go-reloaded)
 
-#### Tools, DevOps & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postgres,vscode,postman" alt="Tools" />
-</p>
+### Payrool
+A Go-based student allowance management system.
 
-#### Frameworks, Data & Methodologies
-<p>
-  <img src="https://img.shields.io/badge/Data_Analysis-Pandas_%7C_NumPy-150458?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Testing-Pytest_%7C_Go_Test-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-  <img src="https://img.shields.io/badge/HealthTech-EHR_%26_Care_Systems-10B981?style=flat-square" />
-  <img src="https://img.shields.io/badge/Architecture-Clean_Code_%7C_CLI_Design-6366F1?style=flat-square" />
-</p>
+**Tech:** Go, SQLite
 
-</div>
+[View Repository](https://github.com/Aocheg/pay-roll)
 
 ---
 
-### 🌟 Featured Projects
+## 💻 Technical Skills
 
-| Project | Tech Stack | Highlights |
-| :--- | :---: | :--- |
-| [**tournament-lab**](https://github.com/Aocheg/tournament-lab) | `Python`, `JSON`, `Unit Testing` | Automated esports tournament management system featuring round-robin fixtures, dynamic league standings, and automated data integrity tests. |
-| [**carelink**](https://github.com/Aocheg/carelink) | `Python` | Health-focused software bridging healthcare workflow coordination, patient data tracking, and clinical support logic. |
-| [**go-reloaded**](https://github.com/Aocheg/go-reloaded) | `Go (Golang)` | Text processing and algorithmic parser written in idiomatic Go with focus on memory safety and speed. |
-| [**python-budget-tracker**](https://github.com/Aocheg/python-budget-tracker) | `Python` | Personal finance and ledger management utility designed for transparent income, expense, and savings monitoring. |
-| [**pong-game**](https://github.com/Aocheg/pong-game) | `JavaScript`, `HTML5`, `CSS3` | Interactive retro arcade simulation with mouse and keyboard physics engine. |
+### Programming Languages
+- Python
+- Go
+- JavaScript
 
----
+### Backend Development
+- FastAPI
+- REST API development
+- Backend application logic
+- SQL and database fundamentals
 
-### 📊 Live GitHub Analytics & Progress
+### Databases
+- SQLite
+- PostgreSQL
 
-<div align="center">
+### Tools
+- Git
+- GitHub
+- Linux
+- Docker
 
-<!-- General GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=Aocheg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Gabriel's GitHub Stats" width="48%" />
-<!-- Top Languages Used -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aocheg&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" width="48%" />
-
-<br/><br/>
-
-<!-- Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Aocheg&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="97%" />
-
-<br/><br/>
-
-<!-- Activity Contribution Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aocheg&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="97%" />
-
-</div>
+### Software Engineering
+- Problem-solving
+- Debugging
+- Unit testing
+- Data validation
+- Version control
 
 ---
 
-### ⚡ Recent Activity & Commits
-<!-- This section updates automatically via GitHub Actions whenever you push commits or on schedule -->
-<!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#2](https://github.com/Aocheg/mission-2project/pull/2) in [Aocheg/mission-2project](https://github.com/Aocheg/mission-2project)
-<!--END_SECTION:activity-->
+## 🎯 Current Engineering Focus
+
+- Strengthening Python and Go backend development
+- Building and integrating REST APIs
+- Improving database design and application architecture
+- Developing frontend skills to build complete applications
+- Exploring AI application development, LLMs, RAG, and AI agents
 
 ---
 
-### 🏆 GitHub Achievements & Trophies
+## 🩺 Beyond Software
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Aocheg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</div>
+I hold a Bachelor of Nursing Science (B.N.Sc.) and am a Registered Nurse (RN).
+
+I am also interested in mental health advocacy through the Resilient Mental Health Network (RMHN).
+
+I believe combining clinical understanding with software engineering can help create more useful and human-centred technology.
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&custom_color_1=#1e1e2e&custom_color_2=#2e90fa&height=90&section=footer" width="100%"/>
-</p>
+## 🤝 Connect With Me
+
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/oche-adanu-a45315414/)
+- **Portfolio:** [My Portfolio](https://aocheg.github.io/portfolio/)
+- **Email:** oche8004@gmail.com
+- **GitHub:** [@Aocheg](https://github.com/Aocheg)
