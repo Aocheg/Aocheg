@@ -54,7 +54,9 @@
       <p>
         <a href="https://github.com/Aocheg/carelink"><strong>View Repository →</strong></a>
         &nbsp;|&nbsp;
-        <a href="https://aocheg.github.io/portfolio/docs/carelink-api.html"><strong>Swagger Docs →</strong></a>
+        <a href="https://carelink-7c5b.onrender.com/"><strong>Live App →</strong></a>
+        &nbsp;|&nbsp;
+        <a href="https://carelink-7c5b.onrender.com/docs"><strong>Live Swagger →</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
